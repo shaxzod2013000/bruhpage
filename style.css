@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
+body{
+    background-color: black;
+}
+.main{
+    max-width: 1440px;
+    border: 2px solid red;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.box{
+    background-color: red;
+    color: white;
+    width: 200px;
+    height: 200px;
+    font-weight: 800;
+}
+@media (max-width:1280px) {
+    body{
+        background-color: yellow;
+    }
+    .box{
+        width: 400px;
+        background-color: blue;
+    }
+}
+@media (max-width:1080px) {
+    body{
+        background-color: red;
+    }
+    .box{
+        width: 200px;
+        background-color: black;
+    }
+}
+@media (max-width:900px) {
+    body{
+        background-color: yellow;
+    }
+    .box{
+        background-color: blue;
+    }
+}
+@media (max-width:755px) {
+    body{
+        background-color: blueviolet;
+    }
+    .box{
+        background-color: violet;
+    }
+}
